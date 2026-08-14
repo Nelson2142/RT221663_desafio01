@@ -1,0 +1,17 @@
+@model Autor
+
+@{
+    ViewData["Title"] = "Detalles del Autor";
+}
+
+<h1>Detalles del Autor</h1>
+
+<dl class="row">
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Nombre)</dt>
+    <dd class="col-sm-10">@Html.DisplayFor(model => model.Nombre)</dd>
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Apellido)</dt>
+    <dd class="col-sm-10">@Html.DisplayFor(model => model.Apellido)</dd>
+</dl>
+
+<a asp-action="Edit" asp-route-id="@Model?.AutorID" class="btn btn-primary">Editar</a>
+<a asp-action="Index" class="btn btn-secondary">Volver a la lista</a>

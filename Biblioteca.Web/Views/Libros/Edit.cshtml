@@ -1,0 +1,42 @@
+@model Libro
+
+@{
+    ViewData["Title"] = "Editar Libro";
+}
+
+<h1>Editar Libro</h1>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="LibroID" />
+            <div class="mb-3">
+                <label asp-for="Titulo" class="form-label"></label>
+                <input asp-for="Titulo" class="form-control" />
+                <span asp-validation-for="Titulo" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="FechaPublicacion" class="form-label"></label>
+                <input asp-for="FechaPublicacion" class="form-control" />
+                <span asp-validation-for="FechaPublicacion" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="AutorID" class="form-label"></label>
+                <select asp-for="AutorID" class="form-select" asp-items="ViewBag.AutorID">
+                    <option value="">-- Seleccione un autor --</option>
+                </select>
+                <span asp-validation-for="AutorID" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="CategoriaID" class="form-label"></label>
+                <select asp-for="CategoriaID" class="form-select" asp-items="ViewBag.CategoriaID">
+                    <option value="">-- Seleccione una categoría --</option>
+                </select>
+                <span asp-validation-for="CategoriaID" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Guardar</button>
+            <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>

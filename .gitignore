@@ -1,0 +1,16 @@
+## Archivos generados por Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+## Publicación
+publish/
+*.publishsettings
+
+## Base de datos local
+*.mdf
+*.ldf

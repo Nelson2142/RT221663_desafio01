@@ -1,0 +1,20 @@
+@model Autor
+
+@{
+    ViewData["Title"] = "Eliminar Autor";
+}
+
+<h1>¿Eliminar este autor?</h1>
+
+<dl class="row">
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Nombre)</dt>
+    <dd class="col-sm-10">@Html.DisplayFor(model => model.Nombre)</dd>
+    <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Apellido)</dt>
+    <dd class="col-sm-10">@Html.DisplayFor(model => model.Apellido)</dd>
+</dl>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="AutorID" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

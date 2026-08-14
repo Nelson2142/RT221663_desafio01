@@ -1,0 +1,38 @@
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center mb-5">
+    <h1>Sistema de Gestión de Biblioteca</h1>
+    <p class="text-muted">Seleccione un módulo para comenzar</p>
+</div>
+
+<div class="row">
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title">Autores</h5>
+                <p class="card-text flex-grow-1">Administrar los autores registrados en el sistema.</p>
+                <a asp-controller="Autores" asp-action="Index" class="btn btn-primary">Ir a Autores</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title">Categorías</h5>
+                <p class="card-text flex-grow-1">Administrar las categorías de libros.</p>
+                <a asp-controller="Categorias" asp-action="Index" class="btn btn-primary">Ir a Categorías</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title">Libros</h5>
+                <p class="card-text flex-grow-1">Administrar el catálogo de libros de la biblioteca.</p>
+                <a asp-controller="Libros" asp-action="Index" class="btn btn-primary">Ir a Libros</a>
+            </div>
+        </div>
+    </div>
+</div>
